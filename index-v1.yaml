@@ -19713,6 +19713,8 @@
   :file: data/rfc10066.yaml
 - :id: RFC 10067
   :file: data/rfc10067.yaml
+- :id: RFC 10068
+  :file: data/rfc10068.yaml
 - :id: RFC 10069
   :file: data/rfc10069.yaml
 - :id: RFC 10070
@@ -19721,6 +19723,8 @@
   :file: data/rfc10073.yaml
 - :id: RFC 10075
   :file: data/rfc10075.yaml
+- :id: RFC 10076
+  :file: data/rfc10076.yaml
 - :id: RFC 10078
   :file: data/rfc10078.yaml
 - :id: RFC 10079
@@ -19729,6 +19733,12 @@
   :file: data/rfc10080.yaml
 - :id: RFC 10082
   :file: data/rfc10082.yaml
+- :id: RFC 10083
+  :file: data/rfc10083.yaml
+- :id: RFC 10084
+  :file: data/rfc10084.yaml
+- :id: RFC 10086
+  :file: data/rfc10086.yaml
 - :id: RFC 10087
   :file: data/rfc10087.yaml
 - :id: RFC 10090
@@ -19739,3 +19749,5 @@
   :file: data/rfc10094.yaml
 - :id: RFC 10097
   :file: data/rfc10097.yaml
+- :id: RFC 10102
+  :file: data/rfc10102.yaml
