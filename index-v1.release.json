@@ -1,11 +1,11 @@
 {
   "version": 1,
   "index": "index-v1",
-  "sha256": "ff315ab5cf3c0e343413ade8d91c808c38ccf33b166a85b95d6c284fa9ad4422",
-  "bytes": 48616,
-  "count": 9880,
-  "generated": "2026-12-11T06:56:44Z",
-  "source_revision": "364718649382dd98c2c225d81723fa7e17c9efd7",
-  "run_id": "48731976891",
+  "sha256": "cfcea7720b4cb68d7028e59a3691b08765541ffd8a404bc51f927579360994f9",
+  "bytes": 48625,
+  "count": 9882,
+  "generated": "2026-12-16T22:01:58Z",
+  "source_revision": "e24e0dafaf5764de039b6b79b75e11ec72ddc2c8",
+  "run_id": "49915460199",
   "repository": "relaton/relaton-data-rfcs"
 }
