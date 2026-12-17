@@ -19749,6 +19749,8 @@
   :file: data/rfc10090.yaml
 - :id: RFC 10091
   :file: data/rfc10091.yaml
+- :id: RFC 10092
+  :file: data/rfc10092.yaml
 - :id: RFC 10093
   :file: data/rfc10093.yaml
 - :id: RFC 10094
@@ -19759,6 +19761,8 @@
   :file: data/rfc10097.yaml
 - :id: RFC 10099
   :file: data/rfc10099.yaml
+- :id: RFC 10101
+  :file: data/rfc10101.yaml
 - :id: RFC 10102
   :file: data/rfc10102.yaml
 - :id: RFC 10107
