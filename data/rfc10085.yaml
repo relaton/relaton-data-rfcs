@@ -114,7 +114,16 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "<p>RFC 8955 defines an extension to BGP that allows for the dissemination of traffic Flow Specifications. The primary application for many network operators is the distribution of traffic filtering actions for Distributed Denial-of-Service (DDoS) mitigation. RFC 8955 also defines a redirect-to-VRF (Virtual Routing and Forwarding) action for policy-based forwarding. This mechanism can be difficult to use, particularly in networks without Layer 3 VPN infrastructure.</p><p>This document defines a new redirect-to-IP Flow Specification action that provides a simpler method of policy-based forwarding. The details of the action, including the IPv4 or IPv6 target address, are encoded in newly defined BGP extended communities (see RFC 4360).</p>"
+  content: "<p>RFC 8955 defines an extension to BGP that allows for the dissemination
+    of traffic Flow Specifications. The primary application for many network operators
+    is the distribution of traffic filtering actions for Distributed Denial-of-Service
+    (DDoS) mitigation. RFC 8955 also defines a redirect-to-VRF (Virtual Routing and
+    Forwarding) action for policy-based forwarding. This mechanism can be difficult
+    to use, particularly in networks without Layer 3 VPN infrastructure.</p><p>This
+    document defines a new redirect-to-IP Flow Specification action that provides
+    a simpler method of policy-based forwarding. The details of the action, including
+    the IPv4 or IPv6 target address, are encoded in newly defined BGP extended communities
+    (see RFC 4360).</p>"
 status:
   stage:
     content: PROPOSED STANDARD

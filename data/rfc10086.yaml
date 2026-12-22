@@ -154,7 +154,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "<p>This document defines an experimental mechanism and its companion YANG data model to enable adaptive subscriptions to YANG notifications. The publisher can dynamically adjust the periodic update interval based on the evaluation of preconfigured conditions (e.g., thresholds or expressions). This allows for finer-grained telemetry by increasing update frequency when certain criteria are met and reducing it otherwise.</p>"
+  content: "<p>This document defines an experimental mechanism and its companion YANG
+    data model to enable adaptive subscriptions to YANG notifications. The publisher
+    can dynamically adjust the periodic update interval based on the evaluation of
+    preconfigured conditions (e.g., thresholds or expressions). This allows for finer-grained
+    telemetry by increasing update frequency when certain criteria are met and reducing
+    it otherwise.</p>"
 status:
   stage:
     content: EXPERIMENTAL

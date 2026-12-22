@@ -134,7 +134,11 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "<p>This document specifies Near Real Time Mirroring version 4 (NRTMv4): a one-way synchronization protocol for Internet Routing Registry (IRR) records. NRTMv4 is based on files that are distributed over HTTPS. The protocol allows instances of IRR Database servers to mirror IRR records, specified in the Routing Policy Specification Language (RPSL), between each other.</p>"
+  content: "<p>This document specifies Near Real Time Mirroring version 4 (NRTMv4):
+    a one-way synchronization protocol for Internet Routing Registry (IRR) records.
+    NRTMv4 is based on files that are distributed over HTTPS. The protocol allows
+    instances of IRR Database servers to mirror IRR records, specified in the Routing
+    Policy Specification Language (RPSL), between each other.</p>"
 status:
   stage:
     content: PROPOSED STANDARD

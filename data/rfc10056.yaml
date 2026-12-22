@@ -154,7 +154,12 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "<p>This document defines a collection of commonly used Traffic Engineering (TE) specific data types, identities, and groupings in YANG data modeling language. These derived common data types, identities, and groupings are intended to be imported by other modules that model configuration and state for TE constructs, such as TE topologies, TE tunnels, TE policies, TE paths, TE Label Switched Paths (LSPs), and TE interfaces.</p><p>This document obsoletes RFC 8776.</p>"
+  content: "<p>This document defines a collection of commonly used Traffic Engineering
+    (TE) specific data types, identities, and groupings in YANG data modeling language.
+    These derived common data types, identities, and groupings are intended to be
+    imported by other modules that model configuration and state for TE constructs,
+    such as TE topologies, TE tunnels, TE policies, TE paths, TE Label Switched Paths
+    (LSPs), and TE interfaces.</p><p>This document obsoletes RFC 8776.</p>"
 status:
   stage:
     content: PROPOSED STANDARD

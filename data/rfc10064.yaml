@@ -154,7 +154,9 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "<p>This document defines a YANG data model for RFC 9543 Network Slice Service. The model can be used in the Network Slice Service Interface between a customer and a provider that offers RFC 9543 Network Slice Services.</p>"
+  content: "<p>This document defines a YANG data model for RFC 9543 Network Slice
+    Service. The model can be used in the Network Slice Service Interface between
+    a customer and a provider that offers RFC 9543 Network Slice Services.</p>"
 status:
   stage:
     content: PROPOSED STANDARD

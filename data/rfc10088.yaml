@@ -114,7 +114,9 @@ script:
 abstract:
 - language: en
   script: Latn
-  content: "<p>This document defines a mechanism for accessing provisioning domain information associated with a proxy, such as other proxy URIs that support different protocols and information about which destinations are accessible using a proxy.</p>"
+  content: "<p>This document defines a mechanism for accessing provisioning domain
+    information associated with a proxy, such as other proxy URIs that support different
+    protocols and information about which destinations are accessible using a proxy.</p>"
 status:
   stage:
     content: PROPOSED STANDARD
