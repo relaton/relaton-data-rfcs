@@ -19767,5 +19767,7 @@
   :file: data/rfc10101.yaml
 - :id: RFC 10102
   :file: data/rfc10102.yaml
+- :id: RFC 10103
+  :file: data/rfc10103.yaml
 - :id: RFC 10107
   :file: data/rfc10107.yaml
